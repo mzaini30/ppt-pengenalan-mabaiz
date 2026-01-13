@@ -1,1 +1,1 @@
-Buatkan rancangan PPT untuk sosialisasi Madrasah Baitul Izzah (pesantren tahfidz Quran tingkat SMP) ke Kuttab Baitul Izzah (sekolah agama sudah tingkat SD)Tuliskan hasilnya di Rancangan.txt
+Ubah Rancangan.txt supaya pakai format seperti ini:Intro to our new strategyKey point 1Key point 2Key point 3---Key metrics from Q1Key point 1Key point 2Key point 3---Next steps + ownershipKey point 1...Pakai bahasa Indonesia tapi ya...
